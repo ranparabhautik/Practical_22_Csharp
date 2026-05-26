@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeDAL/EmployeeDAL.csproj" />
+  <Project Path="Practical-22/Practical-22.csproj" />
+</Solution>

@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\practical-22\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|solutionrelative:practical-22\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\practical-22\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|solutionrelative:practical-22\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\practical-22\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|solutionrelative:practical-22\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\practical-22\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|solutionrelative:practical-22\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\employeedal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\employeedal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\practical-22\\practical-22.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|solutionrelative:practical-22\\practical-22.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\repository\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\repository\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\model\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\model\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\mapping\\employeemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\mapping\\employeemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\practical-22\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2547497F-7BE9-E932-A8E9-EEAD487991FF}|Practical-22\\Practical-22.csproj|solutionrelative:practical-22\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\model\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\model\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\model\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\model\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\model\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\model\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\designpattern\\practical-22\\employeedal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8E9BA37-45C1-AE4B-3FC0-9832574309C0}|EmployeeDAL\\EmployeeDAL.csproj|solutionrelative:employeedal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Practical-22\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\appsettings.Development.json",
+              "RelativeToolTip": "Practical-22\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T05:32:03.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoggingService.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Services\\LoggingService.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Services\\LoggingService.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Services\\LoggingService.cs",
+              "RelativeToolTip": "EmployeeDAL\\Services\\LoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T05:04:38.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeDAL.csproj",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\EmployeeDAL.csproj",
+              "RelativeDocumentMoniker": "EmployeeDAL\\EmployeeDAL.csproj",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\EmployeeDAL.csproj",
+              "RelativeToolTip": "EmployeeDAL\\EmployeeDAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-25T13:16:43.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Practical-22\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Practical-22\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T12:40:44.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Repository\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "EmployeeDAL\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwC8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:04:56.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Repository\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Repository\\IGenericRepo.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Repository\\IGenericRepo.cs",
+              "RelativeToolTip": "EmployeeDAL\\Repository\\IGenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:57:34.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\DTOs\\EmployeeDTO.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Model\\DTOs\\EmployeeDTO.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\DTOs\\EmployeeDTO.cs",
+              "RelativeToolTip": "EmployeeDAL\\Model\\DTOs\\EmployeeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:43:57.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeDAL\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:42:19.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Practical-22\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Practical-22\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T05:32:20.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeMapping.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Mapping\\EmployeeMapping.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Mapping\\EmployeeMapping.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Mapping\\EmployeeMapping.cs",
+              "RelativeToolTip": "EmployeeDAL\\Mapping\\EmployeeMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:41:22.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Program.cs",
+              "RelativeDocumentMoniker": "Practical-22\\Program.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Program.cs",
+              "RelativeToolTip": "Practical-22\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwCMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:05:31.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Practical-22.csproj",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Practical-22.csproj",
+              "RelativeDocumentMoniker": "Practical-22\\Practical-22.csproj",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Practical-22.csproj",
+              "RelativeToolTip": "Practical-22\\Practical-22.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-25T13:16:58.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeeDAL\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:09:34.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "EmployeeDAL\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:38:15.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Practical-22\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\Practical-22\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Practical-22\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:38:25.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Model\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\Entities\\Department.cs",
+              "RelativeToolTip": "EmployeeDAL\\Model\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:00:01.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Model\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\Entities\\Employee.cs",
+              "RelativeToolTip": "EmployeeDAL\\Model\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:59:56.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Model\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Model\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "EmployeeDAL\\Model\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T09:00:53.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Class1.cs",
+              "RelativeDocumentMoniker": "EmployeeDAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\DesignPattern\\Practical-22\\EmployeeDAL\\Class1.cs",
+              "RelativeToolTip": "EmployeeDAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:50:31.82Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
